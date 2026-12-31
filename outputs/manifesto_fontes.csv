@@ -1,0 +1,4 @@
+indicador,arquivo,bytes,sha256
+C&T,ct.csv,2868,e338f968185630e28591a1e94c15aae8f4f63ea1ae750b7dbb3afb5fd82b06fe
+P&D,pd.csv,2646,de6491ea305d099bb6e544694c14a1fabb3755ac9b3acc0fc8ac80c5800b395f
+C&T/receitas,receita.csv,586,f72c26d7327e359f800222862064f9771a761492fdaf8d1dee228bf787d7be19

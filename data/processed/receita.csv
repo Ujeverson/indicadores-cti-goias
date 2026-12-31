@@ -1,0 +1,28 @@
+uf,nome,regiao,percentual_2023,media_2000_2023,diferenca_pp
+SP,São Paulo,Sudeste,3.32,4.28,-0.96
+PR,Paraná,Sul,2.67,2.35,0.32
+RJ,Rio de Janeiro,Sudeste,1.74,1.37,0.37
+SC,Santa Catarina,Sul,1.53,1.49,0.04
+CE,Ceará,Nordeste,1.51,1.15,0.36
+MS,Mato Grosso do Sul,Centro-Oeste,1.47,0.67,0.8
+ES,Espírito Santo,Sudeste,1.37,0.62,0.75
+PB,Paraíba,Nordeste,1.36,1.24,0.12
+BA,Bahia,Nordeste,1.36,1.37,-0.01
+AM,Amazonas,Norte,1.34,0.93,0.41
+AC,Acre,Norte,1.32,0.84,0.48
+RO,Rondônia,Norte,1.01,0.07,0.94
+PA,Pará,Norte,0.96,0.68,0.28
+DF,Distrito Federal,Centro-Oeste,0.94,0.84,0.1
+PI,Piauí,Nordeste,0.89,0.51,0.38
+MT,Mato Grosso,Centro-Oeste,0.86,0.76,0.1
+MG,Minas Gerais,Sudeste,0.86,0.82,0.04
+RN,Rio Grande do Norte,Nordeste,0.86,0.82,0.04
+GO,Goiás,Centro-Oeste,0.79,0.56,0.23
+RR,Roraima,Norte,0.71,0.29,0.42
+SE,Sergipe,Nordeste,0.66,0.6,0.06
+RS,Rio Grande do Sul,Sul,0.62,0.6,0.02
+PE,Pernambuco,Nordeste,0.61,0.75,-0.14
+TO,Tocantins,Norte,0.57,0.48,0.09
+MA,Maranhão,Nordeste,0.54,0.5,0.04
+AL,Alagoas,Nordeste,0.35,0.34,0.01
+AP,Amapá,Norte,0.2,0.32,-0.12

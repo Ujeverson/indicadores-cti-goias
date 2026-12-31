@@ -1,0 +1,310 @@
+{
+  "observacoes": 1344,
+  "ufs": 27,
+  "anos": [
+    2000,
+    2023
+  ],
+  "ausentes": 24,
+  "goias_2023": {
+    "ct_milhoes": 463.0,
+    "pd_milhoes": 163.0,
+    "variacao_nominal_ct_2022_2023_pct": 38.208955223880594,
+    "participacao_ct_brasil_pct": 1.7869548436896951,
+    "pd_sobre_ct_pct": 35.20518358531317,
+    "ct_sobre_receitas_pct": 0.79,
+    "diferenca_media_historica_pp": 0.23,
+    "mediana_uf_ct_receitas_pct": 0.94,
+    "posicao_ct_nominal": 11
+  },
+  "auditoria_somas": [
+    {
+      "ano": 2000,
+      "indicador": "C&T",
+      "diferenca_milhoes": 1.66,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2001,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.1,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2002,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.6,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2003,
+      "indicador": "C&T",
+      "diferenca_milhoes": 1.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2004,
+      "indicador": "C&T",
+      "diferenca_milhoes": -1.1,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2005,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2006,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2007,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2008,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2009,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2010,
+      "indicador": "C&T",
+      "diferenca_milhoes": -4.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2011,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2012,
+      "indicador": "C&T",
+      "diferenca_milhoes": -4.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2013,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2014,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2015,
+      "indicador": "C&T",
+      "diferenca_milhoes": -2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2016,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2017,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2018,
+      "indicador": "C&T",
+      "diferenca_milhoes": -1.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2019,
+      "indicador": "C&T",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2020,
+      "indicador": "C&T",
+      "diferenca_milhoes": -1.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2021,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2022,
+      "indicador": "C&T",
+      "diferenca_milhoes": -2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2023,
+      "indicador": "C&T",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2000,
+      "indicador": "P&D",
+      "diferenca_milhoes": -1.79,
+      "numeros_ausentes": 7
+    },
+    {
+      "ano": 2001,
+      "indicador": "P&D",
+      "diferenca_milhoes": 0.4,
+      "numeros_ausentes": 7
+    },
+    {
+      "ano": 2002,
+      "indicador": "P&D",
+      "diferenca_milhoes": -1.25,
+      "numeros_ausentes": 2
+    },
+    {
+      "ano": 2003,
+      "indicador": "P&D",
+      "diferenca_milhoes": 0.303,
+      "numeros_ausentes": 1
+    },
+    {
+      "ano": 2004,
+      "indicador": "P&D",
+      "diferenca_milhoes": 2.1,
+      "numeros_ausentes": 2
+    },
+    {
+      "ano": 2005,
+      "indicador": "P&D",
+      "diferenca_milhoes": -1.5,
+      "numeros_ausentes": 1
+    },
+    {
+      "ano": 2006,
+      "indicador": "P&D",
+      "diferenca_milhoes": -0.3,
+      "numeros_ausentes": 1
+    },
+    {
+      "ano": 2007,
+      "indicador": "P&D",
+      "diferenca_milhoes": 1.0,
+      "numeros_ausentes": 1
+    },
+    {
+      "ano": 2008,
+      "indicador": "P&D",
+      "diferenca_milhoes": 0.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2009,
+      "indicador": "P&D",
+      "diferenca_milhoes": -0.9,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2010,
+      "indicador": "P&D",
+      "diferenca_milhoes": -0.7,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2011,
+      "indicador": "P&D",
+      "diferenca_milhoes": 0.3,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2012,
+      "indicador": "P&D",
+      "diferenca_milhoes": 0.4,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2013,
+      "indicador": "P&D",
+      "diferenca_milhoes": 3.004,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2014,
+      "indicador": "P&D",
+      "diferenca_milhoes": -4.6,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2015,
+      "indicador": "P&D",
+      "diferenca_milhoes": 2.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2016,
+      "indicador": "P&D",
+      "diferenca_milhoes": -4.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2017,
+      "indicador": "P&D",
+      "diferenca_milhoes": -3.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2018,
+      "indicador": "P&D",
+      "diferenca_milhoes": 2.4,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2019,
+      "indicador": "P&D",
+      "diferenca_milhoes": 5.4,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2020,
+      "indicador": "P&D",
+      "diferenca_milhoes": 4.0005,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2021,
+      "indicador": "P&D",
+      "diferenca_milhoes": -6.0,
+      "numeros_ausentes": 1
+    },
+    {
+      "ano": 2022,
+      "indicador": "P&D",
+      "diferenca_milhoes": -8.0,
+      "numeros_ausentes": 0
+    },
+    {
+      "ano": 2023,
+      "indicador": "P&D",
+      "diferenca_milhoes": 3.0,
+      "numeros_ausentes": 1
+    }
+  ]
+}
